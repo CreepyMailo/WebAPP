@@ -28,7 +28,7 @@ go run main.go
 
 ## Конфигурация
 
-Создайте `.env` файл:
+`.env` файл:
 
 ```
 DB_HOST=localhost
