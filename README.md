@@ -2,8 +2,8 @@
 
 RESTful API для управления пользователями на Go с Gin и PostgreSQL.
 
-```
 # Клонирование и запуск
+```
 git clone https://github.com/your-username/webapp-go-api.git
 cd webapp-go-api
 go run main.go
