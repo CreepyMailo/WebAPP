@@ -10,17 +10,13 @@ import (
 )
 
 func main() {
-	// Инициализация БД
 	db := config.InitDB()
 
-	// Автомиграция. Убедитесь, что это нужно в продакшене!
 	db.AutoMigrate(&models.User{})
 
-	// Инициализация репозитория и обработчиков
 	userRepo := &repositories.UserRepository{DB: db}
 	userHandler := &handlers.UserHandler{Repo: userRepo}
 
-	// Настройка маршрутов
 	router := gin.Default()
 
 	v1 := router.Group("/api/v1")
